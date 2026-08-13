@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#10232d; --muted:#70808a; --line:#e7ecef; --paper:#f7f9f9; --accent:#16a085; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial, Helvetica, sans-serif; }
+button { font:inherit; }
